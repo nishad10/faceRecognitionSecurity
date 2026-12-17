@@ -1,1 +1,18 @@
 private
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Model files downloaded on first run
+models/
+
+# Local settings and editor/OS files
+.env
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
